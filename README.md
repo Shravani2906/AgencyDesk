@@ -149,7 +149,7 @@ Follow these steps to run AgencyDesk locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AgencyDesk.git
+git clone https://github.com/Shravani2906/AgencyDesk
 cd AgencyDesk
 ```
 
